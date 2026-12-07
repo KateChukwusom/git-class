@@ -1,4 +1,0 @@
-bootcamp = "devops"
-
-print(bootcamp)
-
